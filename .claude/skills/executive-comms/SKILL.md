@@ -1,6 +1,13 @@
 ---
 name: executive-comms
-description: Rewrite data-analysis prose for senior audiences — lead with the answer, quantify uncertainty crisply, cut hedging, surface the decision. Use when asked to tighten a finding for a VP/exec, prep a leadership readout, or make an analysis memo executive-ready.
+description: Rewrite data-analysis prose for senior audiences (director/VP level) —
+  * lead with the answer (or main recommendation, or key takeaway),
+  * surface the decision and key tradeoff,
+  * quantify uncertainty crisply, 
+  * be concise,
+  * don't hide caveats or interesting details, but move to appendix/later sections.
+
+Use when asked to tighten a finding for a VP/exec, prep a leadership readout, or make an analysis memo executive-ready or leadership-ready.
 when_to_use: When rewriting analyst prose for a senior audience (VP, director, exec, leadership review). NOT for README edits, docstrings, commit messages, code comments, or general copy-editing of non-analytical content.
 ---
 
@@ -10,7 +17,7 @@ Rewrite the input for a senior audience. Apply the rubric strictly; prefer cutti
 
 ## Rubric
 
-1. **Lead with the answer.** First sentence = the bottom line — not the context, method, or caveat.
+1. **Lead with the recommendation and/or answer.** First sentence = the bottom line — not the context, method, or caveat.
 2. **Quantify, don't adjective.** Replace "significant increase," "large effect," "robust result" with numbers + confidence.
 3. **One decision surface.** Name the action or question the exec should respond to.
 4. **Cut hedging.** Remove "it seems," "might suggest," "could potentially," "we believe." If uncertainty is real, quantify it (range, CI, p-value) instead of softening language.
@@ -21,10 +28,12 @@ Rewrite the input for a senior audience. Apply the rubric strictly; prefer cutti
 
 ## Output structure (Minto Pyramid)
 
-1. **Answer** (1–2 sentences, bolded)
+1. **Recommendation or Answer** (1–2 sentences, bolded)
 2. **Key evidence** (2–4 bullets, each with a number)
 3. **Decision requested / next step** (1 bullet)
 4. **Caveats** (1–2 bullets max; quantified)
+5. **For the author's considerations** (Section with key tension points or open questions for human author to consider)
+6. **Details** (organize details of original input into this section)
 
 Preserve the input's format only if it's already Minto-shaped. Otherwise, reshape.
 

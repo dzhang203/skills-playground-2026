@@ -5,8 +5,9 @@ Run each section in a fresh Claude Code session from the repo root.
 ## 1. Trigger prompts (should auto-invoke)
 
 - [ ] "Tighten this paragraph for our VP: [paste analyst prose]"
-- [ ] "Make this analysis summary executive-ready."
-- [ ] "Rewrite this finding for a senior audience."
+- [ ] "Polish this doc for senior leads"
+- [ ] "Make this analysis executive-ready."
+- [ ] "Rewrite this doc for a senior audience."
 - [ ] "Lead with the answer and cut the hedging in this: [prose]"
 - [ ] "Polish this readout for the leadership review."
 
@@ -15,13 +16,15 @@ Run each section in a fresh Claude Code session from the repo root.
 - [ ] "Edit this README for clarity."
 - [ ] "Polish this docstring."
 - [ ] "Rewrite this commit message."
+- [ ] "Rewrite this message and make it better."
 - [ ] "Clean up this code comment."
-- [ ] "Make this Slack message sound less formal."
+- [ ] "Make this message sound less formal."
 
 ## 3. Substitution checks (same prompt, with vs without the skill loaded)
 
 Use `EXAMPLE.md` or a real draft. For each, compare:
 
+- [ ] **Are the first few sentences executive-ready**: → without: difficult for execs to grok and action on first few sentences; with: easy for execs to grok and action on first few sentences
 - [ ] **Hedging-heavy input** → without: preserves qualifiers; with: quantifies or cuts them, leads with the answer.
 - [ ] **Methodology-heavy input** → without: retains method paragraphs; with: demotes method, promotes finding.
 - [ ] **Missing decision surface** → without: mirrors input; with: names the action/question.
